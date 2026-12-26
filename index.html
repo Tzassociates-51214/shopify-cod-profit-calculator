@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COD Profit Calculator — TZ Associates</title>
+<meta name="description" content="Free calculator for Shopify / COD sellers in Pakistan: real profit after RTO returns, courier charges and ad spend.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow">TZ Associates · Free tool</p>
+    <h1>COD Profit Calculator</h1>
+    <p class="sub">For Shopify &amp; COD sellers in Pakistan. See your <strong>real</strong> profit
+    after returned orders (RTO), courier charges and ad spend — not just price minus product cost.</p>
+  </header>
+
+  <section class="grid">
+    <form id="inputs" class="card" autocomplete="off">
+      <h2>Your numbers (PKR)</h2>
+      <label>Selling price <input type="number" id="price" value="1499" min="0" step="any"></label>
+      <label>Product cost (landed) <input type="number" id="productCost" value="600" min="0" step="any"></label>
+      <label>Packaging per order <input type="number" id="packagingCost" value="50" min="0" step="any"></label>
+      <label>Courier charge per shipped order <input type="number" id="shippingCost" value="250" min="0" step="any"></label>
+      <label>Shipping charged to customer (0 = free) <input type="number" id="shippingCharged" value="0" min="0" step="any"></label>
+      <label>Return fee per returned order <input type="number" id="returnFee" value="150" min="0" step="any"></label>
+      <label>Ad cost per order placed <input type="number" id="adCostPerOrder" value="200" min="0" step="any"></label>
+      <label>Return rate / RTO (%) <input type="number" id="rtoPercent" value="20" min="0" max="100" step="any"></label>
+      <label>Orders placed <input type="number" id="orders" value="100" min="0" step="1"></label>
+    </form>
+
+    <section class="card" aria-live="polite">
+      <h2>Result</h2>
+      <p id="verdict" class="verdict"></p>
+      <dl class="rows">
+        <div><dt>Delivered / returned</dt><dd id="split">—</dd></div>
+        <div><dt>Revenue (delivered only)</dt><dd id="revenue">—</dd></div>
+        <div><dt>Total costs</dt><dd id="totalCosts">—</dd></div>
+        <div class="big"><dt>Profit</dt><dd id="profit">—</dd></div>
+        <div><dt>Profit per delivered order</dt><dd id="perDelivered">—</dd></div>
+        <div><dt>Margin on revenue</dt><dd id="margin">—</dd></div>
+      </dl>
+      <h3>Break-even lines</h3>
+      <dl class="rows">
+        <div><dt>Minimum selling price</dt><dd id="breakEvenPrice">—</dd></div>
+        <div><dt>Maximum RTO you can survive</dt><dd id="breakEvenRto">—</dd></div>
+        <div><dt>Maximum ad cost per order</dt><dd id="maxAd">—</dd></div>
+      </dl>
+      <p class="note">Rule of thumb: if your real RTO is close to the maximum above,
+      confirm orders on WhatsApp/call before dispatch — every avoided return
+      saves the courier charge, the return fee and the ad cost.</p>
+    </section>
+  </section>
+
+  <footer>
+    Built by <strong>Zilly Shah — TZ Associates</strong>, Faisalabad, Pakistan.
+    Want a Shopify store or ads that actually convert?
+    <a href="mailto:pinspiremedia1234@gmail.com">pinspiremedia1234@gmail.com</a>
+  </footer>
+</main>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
